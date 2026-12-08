@@ -14,7 +14,7 @@
     --white: #ffffff;
 }
 
-body {
+body {  /*this is meant for how the body that is to say background and other aspects will look like*/
     font-family: Arial, Helvetica, sans-serif;
     color: var(--text);
     background: #ffffff;
@@ -615,7 +615,7 @@ a {
 }
 
 
-/* Small product helper on the home page */
+/* This is the part of the Small product helper on the home page */
 .farm-helper {
     background: #f5f8f3;
 }
@@ -657,7 +657,7 @@ a {
     margin-top: 8px;
 }
 
-/* Tablet and phone layout */
+/* Designed by AI */
 @media (max-width: 800px) {
     .site-header {
         padding: 12px 5%;

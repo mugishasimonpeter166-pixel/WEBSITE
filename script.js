@@ -1,6 +1,5 @@
-// AI assistance: This JavaScript starter was prepared with ChatGPT. Study and adapt it before submission.
 
-// Open and close the navigation menu on small screens.
+//This is to open and close the navigation menu on small screens.
 const menuButton = document.getElementById("menuButton");
 const navigation = document.getElementById("navigation");
 
@@ -16,7 +15,7 @@ if (menuButton && navigation) {
     });
 }
 
-// Search and filter the products page.
+// this is still under development because it requires a database and a server which i don't know yet . it helps to Search and filter the products page.
 const searchInput = document.getElementById("searchInput");
 const searchButton = document.getElementById("searchButton");
 const filterButtons = document.querySelectorAll(".filter-button");
@@ -74,7 +73,7 @@ filterButtons.forEach(function (button) {
     });
 });
 
-// This is only a front-end demonstration, not a real login system.
+// This is only a front-end demonstration, not a real login system because it also requires a database and a server which i will up data later in the next semester.
 const loginForm = document.getElementById("loginForm");
 const loginMessage = document.getElementById("loginMessage");
 
@@ -94,7 +93,7 @@ if (loginForm) {
 }
 
 
-// Recommend a product category based on what the visitor selects.
+// This help in Recommending  a product category based on what the customer selects. it is also still under development
 const farmNeed = document.getElementById("farmNeed");
 const recommendButton = document.getElementById("recommendButton");
 const farmResult = document.getElementById("farmResult");
