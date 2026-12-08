@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KMJ Agro | Contact</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+       <header class="site-header">
+        <a class="logo" href="index.html">
+            <img src="./favicon.svg" alt="KMJ Agro Farmers Centre logo">
+            <span><strong>KMJ AGRO</strong><small>FARMER'S CENTRE</small></span>
+        </a>
+        <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false"><h4>MENU</h4></button>
+        <nav class="navigation" id="navigation">
+            <a href="index.html">Home</a><a href="product.html">Products</a>
+            <a class="active" href="contact.html">Contact</a><a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <p class="small-heading">WE ARE READY TO HELP</p>
+            <h1>Get In Touch</h1>
+            <p>Ask us about agricultural products and supplies for your farm.</p>
+        </section>
+
+        <section class="contact-layout section">
+            <div class="contact-information">
+                <p class="small-heading">CONTACT KMJ AGRO</p>
+                <h2>Let's Talk About Your Farm</h2>
+                <p>Send us a message or call us using the contact details below.</p>
+                <div class="contact-detail"><span>☎</span><div><strong>Phone</strong><a href="tel:+256755441928">+256 755 441 928</a></div></div>
+                <div class="contact-detail"><span>✉</span><div><strong>Email</strong><a href="mailto:mugishasimonpeter3@gmail.com">mugishasimonpeter3@gmail.com</a></div></div>
+            </div>
+
+            <form class="contact-form" action="https://formsubmit.co/mugishasimonpeter3@gmail.com" method="POST">
+                <h2>Send a Message</h2>
+                <input type="hidden" name="_subject" value="New message from KMJ Agro website">
+                <input type="hidden" name="_captcha" value="false">
+                <label for="visitorName">Your Name</label>
+                <input id="visitorName" type="text" name="name" placeholder="Enter your name" required>
+                <label for="visitorEmail">Email Address</label>
+                <input id="visitorEmail" type="email" name="email" placeholder="Enter your email" required>
+                <label for="visitorMessage">Your Message</label>
+                <textarea id="visitorMessage" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+                <button class="button button-green" type="submit">Send Message</button>
+                
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div><strong>KMJ AGRO</strong><p>Farmer's Centre</p></div>
+        <div class="footer-links"><a href="index.html">Home</a><a href="product.html">Products</a><a href="contact.html">Contact</a><a href="login.html">Login</a></div>
+        <p class="copyright">© 2026 KMJ Agro Farmer's Centre. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

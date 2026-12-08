@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KMJ Agro | Login</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   
+    <header class="site-header">
+        <a class="logo" href="index.html">
+            <img src="./favicon.svg" alt="KMJ Agro Farmers Centre logo">
+            <span><strong>KMJ AGRO</strong><small>FARMER'S CENTRE</small></span>
+        </a>
+        <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false"><h4>MENU</h4></button>
+        <nav class="navigation" id="navigation">
+            <a href="index.html">Home</a><a href="product.html">Products</a>
+            <a href="contact.html">Contact</a><a class="active" href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main class="login-area">
+        <section class="login-intro">
+            <p class="small-heading">KMJ AGRO FARMER'S CENTRE</p>
+            <h1>Welcome Back</h1>
+            <p>Our esteemed customer, thank you for choosing KMJ Farmer's centre located in Namuungo.</p>
+            <a class="button button-light" href="product.html">Explore Products</a>
+        </section>
+        <form class="login-box" id="loginForm">
+            <h2>Sign In</h2>
+            <label for="loginEmail">Email Address</label>
+            <input type="email" id="loginEmail" placeholder="Enter your email" required>
+            <label for="loginPassword">Password</label>
+            <input type="password" id="loginPassword" placeholder="Enter your password" required>
+            <button class="button button-green" type="submit">Sign In</button>
+            <p id="loginMessage" class="login-message" aria-live="polite"></p>
+            <p class="login-help">Need help? <a href="contact.html">Contact us</a>.</p>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <div><strong>KMJ AGRO</strong><p>Farmer's Centre</p></div>
+        <div class="footer-links"><a href="index.html">Home</a><a href="product.html">Products</a><a href="contact.html">Contact</a><a href="login.html">Login</a></div>
+        <p class="copyright">© 2026 KMJ Agro Farmer's Centre. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KMJ Agro Farmers Centre | Home</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <header class="site-header">
+        <a class="logo" href="index.html">
+            <img src="./favicon.svg" alt="KMJ Agro Farmers Centre logo">
+            <span><strong>KMJ AGRO</strong><small>FARMER'S CENTRE</small></span>
+        </a>
+        <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false"><h4>HOME</h4></button>
+        <nav class="navigation" id="navigation">
+            <a class="active" href="index.html">Home</a>
+            <a href="product.html">Products</a>
+            <a href="contact.html">Contact</a>
+            <a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="home-hero">
+            <div class="hero-content">
+                <p class="small-heading">YOUR TRUSTED AGRICULTURAL PARTNER</p>
+                <h1>Growing Better.<br><span>Harvesting More.</span></h1>
+                <p>Find agricultural products and useful farm supplies to support healthy crops and better farming.</p>
+                <div class="button-row">
+                    <a class="button button-green" href="product.html">Explore Products</a>
+                    <a class="button button-light" href="#about">Learn More</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="benefits">
+            <article class="benefit">
+                <span class="benefit-icon">✓</span>
+                <h2>Quality Products</h2>
+                <p>A range of agricultural supplies for different farming needs.</p>
+            </article>
+            <article class="benefit">
+                <span class="benefit-icon">♧</span>
+                <h2>Farmer Support</h2>
+                <p>We help customers find products that suit their farming activities.</p>
+            </article>
+            <article class="benefit">
+                <span class="benefit-icon">↗</span>
+                <h2>Farm Growth</h2>
+                <p>Helping farming communities work towards productive farms.</p>
+            </article>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <p class="small-heading">WHAT WE OFFER</p>
+                <h2>Products for Your Farm</h2>
+                <p>Explore some of the product groups available at KMJ Agro Farmers Centre.</p>
+            </div>
+            <div class="card-grid">
+                <article class="product-card">
+                    <div class="product-picture picture-seeds" role="img" aria-label="Illustration of growing green seedlings">🌱</div>
+                    <div class="card-content">
+                        <p class="category">PLANTING</p>
+                        <h3>Seeds</h3>
+                        <p>Seed options for different gardens and farming activities.</p>
+                        <a class="text-link" href="product.html">View products </a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-picture picture-fertilizer" role="img" aria-label="Illustration representing fertiliser and soil nutrition">🌾</div>
+                    <div class="card-content">
+                        <p class="category">SOIL NUTRITION</p>
+                        <h3>Fertilisers</h3>
+                        <p>Products for supporting soil nutrition and crop development.</p>
+                        <a class="text-link" href="product.html">View products </a>
+                    </div>
+                </article>
+                <article class="product-card">
+                    <div class="product-picture picture-tools" role="img" aria-label="Illustration of farm tools">🧑‍🌾</div>
+                    <div class="card-content">
+                        <p class="category">FARM SUPPLIES</p>
+                        <h3>Farm Tools</h3>
+                        <p>Useful tools and supplies for everyday farm activities.</p>
+                        <a class="text-link" href="product.html">View products </a>
+                    </div>
+                </article>
+            </div>
+            <div class="center">
+                <a class="button button-green" href="product.html">View All Products</a>
+            </div>
+        </section>
+
+        <section class="farm-helper section">
+            <div class="section-heading">
+                <p class="small-heading">KMJ FARM HELPER</p>
+                <h2>What Does Your Farm Need?</h2>
+                <p>Choose what you need help with and get a product category to explore.</p>
+            </div>
+            <div class="helper-box">
+                <label for="farmNeed">I am looking for:</label>
+                <select id="farmNeed">
+                    <option value="">Choose an option</option>
+                    <option value="seeds">Seeds for planting</option>
+                    <option value="fertilizers">Soil nutrition</option>
+                    <option value="crop-care">Crop protection</option>
+                    <option value="tools">Farm tools</option>
+                </select>
+                <button class="button button-green" id="recommendButton" type="button">Find Products</button>
+                <p id="farmResult" class="helper-result" aria-live="polite">Your recommendation will appear here.</p>
+                <a id="farmLink" class="text-link" href="product.html" hidden>Explore products </a>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <div class="about-text">
+                <p class="small-heading">ABOUT KMJ AGRO</p>
+                <h2>Helping Farmers Grow With Confidence</h2>
+                <p>KMJ Agro Farmer's Centre supports farmers by providing access to agricultural products and farm supplies.</p>
+                <p>Our aim is to make it easier for customers to find products that support their farming activities.</p>
+                <a class="button button-green" href="contact.html">Talk to Us</a>
+            </div>
+            <div class="about-note">
+                <span>🌿</span>
+                <h3>Growing together</h3>
+                <p>Good farming starts with the right information and suitable farm supplies.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div><strong>KMJ AGRO</strong><p>Farmer's Centre</p></div>
+        <div class="footer-links">
+            <a href="index.html">Home</a><a href="product.html">Products</a>
+            <a href="contact.html">Contact</a><a href="login.html">Login</a>
+        </div>
+        <p class="copyright">© 2026 KMJ Agro Farmer's Centre. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

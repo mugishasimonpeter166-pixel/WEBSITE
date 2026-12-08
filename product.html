@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KMJ Agro | Products</title>
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+       <header class="site-header">
+        <a class="logo" href="index.html">
+            <img src="./favicon.svg" alt="KMJ Agro Farmers Centre logo">
+            <span><strong>KMJ AGRO</strong><small>FARMER'S CENTRE</small></span>
+        </a>
+        <button class="menu-button" id="menuButton" aria-label="Open navigation" aria-expanded="false"><h4>MENU</h4></button>
+        <nav class="navigation" id="navigation">
+            <a href="index.html">Home</a><a class="active" href="product.html">Products</a>
+            <a href="contact.html">Contact</a><a href="login.html">Login</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-hero">
+            <p class="small-heading">QUALITY AGRICULTURAL SOLUTIONS</p>
+            <h1>Explore Our Products</h1>
+            <p>Find farm supplies for planting, soil nutrition, crop care and everyday farm work.</p>
+        </section>
+
+        <section class="section">
+            <div class="section-heading">
+                <p class="small-heading">OUR CATALOGUE</p>
+                <h2>Find What Your Farm Needs</h2>
+                <p>Search by product name or choose a category.</p>
+            </div>
+
+            <div class="search-area">
+                <label class="visually-hidden" for="searchInput">Search products</label>
+                <input type="search" id="searchInput" placeholder="Search for a product...">
+                <button class="button button-green" id="searchButton" type="button">Search</button>
+            </div>
+
+            <div class="filter-buttons" aria-label="Product categories">
+                <button class="filter-button active" data-category="all" type="button">All Products</button>
+                <button class="filter-button" data-category="seeds" type="button">Seeds</button>
+                <button class="filter-button" data-category="fertilizers" type="button">Fertilisers</button>
+                <button class="filter-button" data-category="crop-care" type="button">Crop Care</button>
+                <button class="filter-button" data-category="tools" type="button">Farm Tools</button>
+            </div>
+
+            <div class="card-grid catalogue-grid" id="productGrid">
+                <article class="product-card catalogue-card" data-category="seeds" data-name="maize seeds">
+                    <div class="product-picture picture-seeds" role="img" aria-label="Green maize seedlings"><img src="https://tse2.mm.bing.net/th/id/OIP.LHqprK5Wuy4D0lXrveCF4wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"></div>
+                    <div class="card-content"><p class="category">SEEDS</p><h3>Maize Seeds</h3>
+                        <p>Maize seed options for farmers and different planting needs.</p>
+                        <a class="button button-outline" href="contact.html">Ask About This Product</a>
+                    </div>
+                </article>
+                <article class="product-card catalogue-card" data-category="fertilizers" data-name="farm fertilisers npk">
+                    <div class="product-picture picture-fertilizer" role="img" aria-label="Healthy crop growing in soil"><img src="https://eos.com/wp-content/uploads/2023/11/components-of-different-types-of-fertilizers.jpg"></div>
+                    <div class="card-content"><p class="category">FERTILISERS</p><h3>Farm Fertilisers</h3>
+                        <p>Fertiliser products for soil nutrition and crop development.</p>
+                        <a class="button button-outline" href="contact.html">Ask About This Product</a>
+                    </div>
+                </article>
+                <article class="product-card catalogue-card" data-category="crop-care" data-name="crop protection pest control">
+                    <div class="product-picture picture-care" role="img" aria-label="Healthy green plant leaves"><img src="https://tse3.mm.bing.net/th/id/OIF.rex8ZTN1TyCSdKSiqOzgDw?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"></div>
+                    <div class="card-content"><p class="category">CROP CARE</p><h3>Crop Protection</h3>
+                        <p>Products used to help manage crop pests and maintain crop health.</p>
+                        <a class="button button-outline" href="contact.html">Ask About This Product</a>
+                    </div>
+                </article>
+                <article class="product-card catalogue-card" data-category="tools" data-name="farm tools equipment">
+                    <div class="product-picture picture-tools" role="img" aria-label="Farm worker with farming tools"><img src="  https://screenshots.scribd.com/Scribd/252_100_85/326/367956029/1.jpeg" alt=""></div>
+                    <div class="card-content"><p class="category">FARM TOOLS</p><h3>Farm Tools</h3>
+                        <p>Useful equipment for everyday agricultural activities.</p>
+                        <a class="button button-outline" href="contact.html">Ask About This Product</a>
+                    </div>
+                </article>
+                <article class="product-card catalogue-card" data-category="seeds" data-name="vegetable seeds">
+                    <div class="product-picture picture-vegetables" role="img" aria-label="Fresh vegetables"><img src="https://tse1.mm.bing.net/th/id/OIP.mlsWTOsqivkdjRyKyzhmCQHaI4?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"></div>
+                    <div class="card-content"><p class="category">SEEDS</p><h3>Vegetable Seeds</h3>
+                        <p>Seed varieties for home gardens and commercial farming.</p>
+                        <a class="button button-outline" href="contact.html">Ask About This Product</a>
+                    </div>
+                </article>
+                <article class="product-card catalogue-card" data-category="fertilizers" data-name="organic fertiliser soil">
+                    <div class="product-picture picture-organic" role="img" aria-label="Rich soil and growing plant"><img src="https://tse4.mm.bing.net/th/id/OIP.BVvgQCrUtpKiTQ1KZfys1wHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"></div>
+                    <div class="card-content"><p class="category">FERTILISERS</p><h3>Organic Soil Products</h3>
+                        <p>Products intended to support soil health and plant growth.</p>
+                        <a class="button button-outline" href="contact.html">Ask About This Product</a>
+                    </div>
+                </article>
+            </div>
+            <p class="no-products" id="noProducts" hidden>No products found. Try another search.</p>
+        </section>
+
+        <section class="callout">
+            <h2>Not Sure What Your Farm Needs?</h2>
+            <p>Contact KMJ Agro Farmers Centre and tell us what you are looking for.</p>
+            <a class="button button-light" href="contact.html">Contact Us</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div><strong>KMJ AGRO</strong><p>Farmers Centre</p></div>
+        <div class="footer-links"><a href="index.html">Home</a><a href="product.html">Products</a><a href="contact.html">Contact</a><a href="login.html">Login</a></div>
+        <p class="copyright">© 2026 KMJ Agro Farmer's Centre. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
